@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#082b3b">
-<meta name="description" content="Explore like a local without needing a tour guide. Discover local food, hidden places and authentic experiences with Perfect Trip Planning.">
-<title>Perfect Trip Planning — Your journey, perfectly planned</title>
+<meta name="description" content="Discover local food, places to stay, experiences and travel planning tools in one app. Explore independently with Perfect Trip Planning.">
+<title>Perfect Trip Planning — Discover more. Travel your way.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -115,6 +115,49 @@
 @media(max-width:800px){.local-intro{grid-template-columns:1fr;gap:22px;margin-bottom:38px}.local-heading h2{font-size:clamp(44px,8vw,62px)}.local-copy{max-width:620px}.local-copy p{font-size:16px}.local-grid{grid-template-columns:1fr 1fr}.local-food{grid-column:1/-1;min-height:330px}.local-card{min-height:290px}}
 @media(max-width:520px){.local-intro{margin-bottom:30px;gap:17px}.local-heading .kicker{margin-bottom:16px}.local-heading h2{font-size:clamp(42px,11vw,54px);line-height:1.02}.local-copy p{font-size:15px;line-height:1.7}.local-copy p+p{font-size:13px}.local-grid{grid-template-columns:1fr;gap:13px}.local-food{grid-column:auto;min-height:300px}.local-card{min-height:270px;border-radius:17px}.local-caption{left:19px;right:19px;bottom:19px}.local-caption h3{font-size:20px}.local-note{font-size:13px}}
 
+
+/* App capabilities — premium editorial feature system */
+.app-suite{background:#f4f8f8}
+.suite-heading{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:end;margin-bottom:48px}
+.suite-heading h2{font-size:clamp(40px,5.3vw,64px);line-height:1.02;letter-spacing:-.06em;max-width:700px;margin:16px 0 0}
+.suite-heading>p{max-width:430px;color:#607582;font-size:17px;line-height:1.8;margin:0 0 5px}
+.suite-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.suite-card{min-height:390px;padding:29px;border:1px solid #e2ebec;border-radius:22px;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.suite-card h3{font:750 clamp(23px,2.6vw,31px)/1.12 Manrope,sans-serif;letter-spacing:-.045em;max-width:430px;margin:27px 0 11px}
+.suite-card>p{font-size:14px;line-height:1.75;color:#647984;max-width:440px;margin:0}
+.suite-top{display:flex;justify-content:space-between;align-items:center}
+.suite-index{font-size:10px;letter-spacing:1.7px;font-weight:800;color:#63818a}
+.suite-symbol{width:38px;height:38px;border-radius:12px;background:#eaf7f5;color:#079b90;display:grid;place-items:center;font-size:20px}
+.suite-featured{background:#092d3b;color:white;border-color:#092d3b}
+.suite-featured .suite-index{color:#9bcacb}
+.suite-featured h3{font-size:clamp(28px,3.2vw,38px)}
+.suite-featured>p{color:#c0d5d9}
+.suite-featured .suite-symbol{background:#164756;color:#8ce9dd}
+.suite-art{height:140px;margin-top:auto;position:relative;overflow:hidden;border-radius:15px;background:linear-gradient(135deg,#164858,#0b3445)}
+.discover-art:before,.discover-art:after{content:"";position:absolute;border:1px solid rgba(151,219,211,.24);border-radius:50%;width:260px;height:160px;transform:rotate(-24deg);left:14%;top:20%}
+.discover-art:after{width:340px;height:210px;left:32%;top:-24%}
+.map-road{position:absolute;width:130%;height:3px;background:#7bcfc4;transform:rotate(-19deg);left:-10%;top:56%;box-shadow:0 0 0 7px rgba(123,207,196,.1)}
+.map-pin{position:absolute;color:#9af0df;font-size:25px;text-shadow:0 0 18px #9af0df}
+.pin-one{left:28%;top:26%}.pin-two{right:25%;bottom:17%}
+.map-label{position:absolute;font-size:8px;letter-spacing:1.2px;color:#d5eeeb;background:rgba(4,29,42,.72);padding:7px 9px;border-radius:5px;z-index:2}
+.label-one{left:13%;top:13%}.label-two{right:10%;top:47%}
+.suite-photo{height:145px;margin-top:auto;border-radius:15px;background-size:cover;background-position:center}
+.food-art{background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85')}
+.stay-art{background-image:url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85')}
+.experience-art{background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85')}
+.plan-art{margin-top:auto;padding:17px 18px;border-radius:15px;background:#eff7f6}
+.plan-line{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid #dce9e7;font-size:12px;color:#46636c}
+.plan-line:last-child{border:0}.plan-line i{width:8px;height:8px;border-radius:50%;background:#12b8a6}.plan-line b{margin-left:auto;color:#079b90}
+.suite-last{background:#e1f4f1;border-color:#d5eeea}
+.freedom-art{margin-top:auto;display:flex;align-items:baseline;gap:9px;color:#73918f;font:800 24px Manrope;letter-spacing:-1px}
+.freedom-art strong{font-size:clamp(46px,6vw,68px);letter-spacing:-.07em;color:#087f78}
+.suite-foot{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:27px;padding-top:21px;border-top:1px solid #dce7e8}
+.suite-foot span{font-size:10px;letter-spacing:1.7px;font-weight:800;color:#789097}
+.suite-foot a{font-size:13px;font-weight:700;color:#087f78}
+.suite-foot b{padding-left:7px}
+@media(max-width:800px){.suite-heading{grid-template-columns:1fr;gap:18px;margin-bottom:34px}.suite-heading h2{font-size:clamp(38px,7vw,54px)}.suite-heading>p{font-size:16px}.suite-card{min-height:370px;padding:24px}}
+@media(max-width:520px){.suite-heading{gap:15px}.suite-heading h2{font-size:40px}.suite-heading>p{font-size:15px;line-height:1.7}.suite-grid{grid-template-columns:1fr;gap:12px}.suite-card{min-height:345px;padding:23px;border-radius:18px}.suite-card h3{font-size:27px;margin-top:22px}.suite-photo,.suite-art{height:135px}.suite-foot{align-items:flex-start;flex-direction:column;gap:12px}.freedom-art strong{font-size:58px}}
+
 </style>
 </head>
 <body>
@@ -125,14 +168,14 @@
 </header>
 <main>
 <section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">Travel independently. Discover more.</div><h1>Skip the tour guide.<br>Find the local way.</h1><p>You don’t need an expensive tour or a fixed group itinerary to experience a place. PTP helps you discover local food, hidden gems and memorable experiences — so you can explore confidently, at your own pace.</p><div class="hero-actions"><a class="btn" href="#app">Discover PTP <span aria-hidden="true">→</span></a><a class="btn light" href="#local-life">Explore like a local</a></div><div class="trust"><span>Your own pace</span><span>Local discoveries</span><span>More authentic experiences</span></div></div></div></section>
-<section class="section" id="why"><div class="wrap center"><div class="kicker">Your local discovery companion</div><h2>See more than the usual tourist spots.</h2><p class="lead">The best parts of a destination are often found beyond the guidebook. PTP helps bring local discoveries and the practical details of your trip together.</p><div class="features">
-<article class="feature"><div class="ico">⌖</div><h3>Discover local favourites</h3><p>Find neighbourhood spots and experiences beyond the standard tourist trail.</p></article>
-<article class="feature"><div class="ico">♨</div><h3>Eat like a local</h3><p>Explore street food, local restaurants and the flavours people love in each destination.</p></article>
-<article class="feature"><div class="ico">✧</div><h3>Find hidden gems</h3><p>Uncover interesting places and memorable stops you might otherwise pass by.</p></article>
-<article class="feature"><div class="ico">⌂</div><h3>Stay in the right place</h3><p>Explore accommodation options and choose a base that suits the way you want to travel.</p></article>
-<article class="feature"><div class="ico">◎</div><h3>Build your own adventure</h3><p>Shape your days around your interests instead of following a group timetable.</p></article>
-<article class="feature"><div class="ico">↗</div><h3>Keep the details together</h3><p>Bring your plans and important trip information together in one handy place.</p></article>
-</div></div></section>
+<section class="section app-suite" id="why"><div class="wrap"><div class="suite-heading"><div><div class="kicker">Meet your travel companion</div><h2>Everything you need to make a trip your own.</h2></div><p>From the first spark of inspiration to the places you discover along the way, PTP brings the pieces of your journey into one easy-to-use app.</p></div><div class="suite-grid">
+<article class="suite-card suite-featured"><div class="suite-top"><span class="suite-index">01 / DISCOVER</span><span class="suite-symbol">⌖</span></div><h3>Find the places worth travelling for.</h3><p>Explore destinations, neighbourhood favourites and local gems beyond the usual tourist checklist.</p><div class="suite-art discover-art"><span class="map-label label-one">LOCAL FAVOURITE</span><span class="map-pin pin-one">●</span><span class="map-label label-two">HIDDEN GEM</span><span class="map-pin pin-two">●</span><span class="map-road"></span></div></article>
+<article class="suite-card"><div class="suite-top"><span class="suite-index">02 / EAT</span><span class="suite-symbol">✳</span></div><h3>Discover food with local flavour.</h3><p>Find restaurants, cafés and food experiences that let you taste more of the destination.</p><div class="suite-photo food-art" role="img" aria-label="A spread of delicious food"></div></article>
+<article class="suite-card"><div class="suite-top"><span class="suite-index">03 / STAY</span><span class="suite-symbol">⌂</span></div><h3>Find a place that feels right.</h3><p>Explore accommodation options and compare places to stay for the kind of trip you want.</p><div class="suite-photo stay-art" role="img" aria-label="Beautiful accommodation overlooking a destination"></div></article>
+<article class="suite-card"><div class="suite-top"><span class="suite-index">04 / EXPERIENCE</span><span class="suite-symbol">✧</span></div><h3>Make room for memorable moments.</h3><p>Discover things to do, local experiences and interesting ways to spend your time.</p><div class="suite-photo experience-art" role="img" aria-label="A lively travel and cultural experience"></div></article>
+<article class="suite-card"><div class="suite-top"><span class="suite-index">05 / PLAN</span><span class="suite-symbol">▤</span></div><h3>Bring your trip together.</h3><p>Keep your travel plans and important details organised, so you can spend less time juggling information.</p><div class="plan-art"><div class="plan-line"><i></i><span>Discover your destination</span><b>✓</b></div><div class="plan-line"><i></i><span>Save places to explore</span><b>✓</b></div><div class="plan-line"><i></i><span>Get ready to go</span><b>→</b></div></div></article>
+<article class="suite-card suite-last"><div class="suite-top"><span class="suite-index">06 / GO YOUR WAY</span><span class="suite-symbol">↗</span></div><h3>Your journey. Your choices.</h3><p>No fixed group schedule. No one-size-fits-all holiday. Explore at your own pace and make the trip yours.</p><div class="freedom-art"><span>GO</span><span>YOUR</span><strong>WAY.</strong></div></article>
+</div><div class="suite-foot"><span>ONE APP. MORE WAYS TO EXPLORE.</span><a href="#app">See what PTP can do <b>↗</b></a></div></div></section>
 
 <section class="section local-life" id="local-life"><div class="wrap"><div class="local-intro"><div class="local-heading"><div class="kicker">A different way to travel</div><h2>The city is yours<br>to discover<span class="local-period">.</span></h2></div><div class="local-copy"><p>Skip the packaged itinerary. Find the places locals return to — the food, neighbourhoods and experiences that make a destination worth exploring.</p><p>PTP brings local discovery and trip essentials together, so you can travel independently and on your terms.</p></div></div><div class="local-grid">
 <article class="local-card local-food"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1100&q=85" alt="A table of freshly prepared local food" loading="lazy"><div class="local-caption"><span>01 / TASTE</span><h3>Follow the flavour</h3><p>Discover local dishes, street food and places worth coming back for.</p></div></article>
