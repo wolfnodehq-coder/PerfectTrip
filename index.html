@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#082b3b">
-<meta name="description" content="Perfect Trip Planning brings your travel inspiration, planning and bookings together in one seamless experience.">
+<meta name="description" content="Explore like a local without needing a tour guide. Discover local food, hidden places and authentic experiences with Perfect Trip Planning.">
 <title>Perfect Trip Planning — Your journey, perfectly planned</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -91,6 +91,24 @@
  .reveal{opacity:1;transform:none}
 }
 
+
+/* Local food and independent-travel story */
+.hero{background-image:linear-gradient(90deg,rgba(4,29,42,.9),rgba(4,29,42,.58) 58%,rgba(4,29,42,.2)),url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=2200&q=85')}
+.local-life{background:#f7fbfa}
+.local-intro{max-width:800px;margin:0 auto 44px}
+.local-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px}
+.local-card{position:relative;min-height:360px;overflow:hidden;border-radius:22px;background:#dcebea;isolation:isolate}
+.local-card:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(0deg,rgba(4,28,39,.88),transparent);z-index:0}
+.local-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.local-card:hover img{transform:scale(1.06)}
+.local-caption{position:absolute;z-index:1;left:24px;right:24px;bottom:23px;color:white}
+.local-caption span{font-size:10px;font-weight:800;letter-spacing:1.8px;color:#8ce9dd}
+.local-caption h3{font:700 22px Manrope,sans-serif;margin:9px 0 6px}
+.local-caption p{font-size:13px;line-height:1.6;color:#e3eff0;margin:0}
+.local-note{text-align:center;color:#39716f;font-weight:600;font-size:14px;margin:28px auto 0;line-height:1.7}
+@media(max-width:800px){.local-grid{grid-template-columns:1fr 1fr}.local-food{grid-column:1/-1;min-height:330px}.local-card{min-height:290px}}
+@media(max-width:520px){.local-intro{margin-bottom:30px}.local-grid{grid-template-columns:1fr;gap:13px}.local-food{grid-column:auto;min-height:300px}.local-card{min-height:270px;border-radius:17px}.local-caption{left:19px;right:19px;bottom:19px}.local-caption h3{font-size:20px}.local-note{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -100,30 +118,37 @@
 <nav class="links" id="site-links" aria-label="Main navigation"><a href="#why">Why PTP</a><a href="#experience">The experience</a><a href="#explore">Explore</a><a href="#about">About</a><a class="btn" href="#app">Get the app</a></nav>
 </header>
 <main>
-<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">More than a trip. A better way to travel.</div><h1>Your journey.<br>Perfectly planned.</h1><p>From the first spark of inspiration to the moments you’ll remember forever, bring your travel plans together in one seamless place.</p><div class="hero-actions"><a class="btn" href="#app">Discover PTP <span aria-hidden="true">→</span></a><a class="btn light" href="#experience">Explore the experience</a></div><div class="trust"><span>Plan with confidence</span><span>Everything in one place</span><span>Made for curious travellers</span></div></div></div></section>
-<section class="section" id="why"><div class="wrap center"><div class="kicker">Travel, brought together</div><h2>Less time organising. More time discovering.</h2><p class="lead">Great trips are made of little details. PTP brings the pieces together so you can focus on the excitement of going.</p><div class="features">
-<article class="feature"><div class="ico">✧</div><h3>AI-powered trip planning</h3><p>Turn your ideas, interests and travel style into a trip that feels like yours.</p></article>
-<article class="feature"><div class="ico">⌂</div><h3>Places to stay</h3><p>Explore accommodation options and keep your stay plans connected to your journey.</p></article>
-<article class="feature"><div class="ico">✈</div><h3>Flights made simpler</h3><p>Bring flight discovery and the rest of your travel planning into one experience.</p></article>
-<article class="feature"><div class="ico">◎</div><h3>Things to experience</h3><p>Find activities, local highlights and memorable ways to experience every destination.</p></article>
-<article class="feature"><div class="ico">▤</div><h3>Your trip, organised</h3><p>Keep important travel details and plans together, ready when you need them.</p></article>
-<article class="feature"><div class="ico">↗</div><h3>Travel your way</h3><p>Whether it’s a weekend escape or a journey across continents, make it your own.</p></article>
+<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">Travel independently. Discover more.</div><h1>Skip the tour guide.<br>Find the local way.</h1><p>You don’t need an expensive tour or a fixed group itinerary to experience a place. PTP helps you discover local food, hidden gems and memorable experiences — so you can explore confidently, at your own pace.</p><div class="hero-actions"><a class="btn" href="#app">Discover PTP <span aria-hidden="true">→</span></a><a class="btn light" href="#local-life">Explore like a local</a></div><div class="trust"><span>Your own pace</span><span>Local discoveries</span><span>More authentic experiences</span></div></div></div></section>
+<section class="section" id="why"><div class="wrap center"><div class="kicker">Your local discovery companion</div><h2>See more than the usual tourist spots.</h2><p class="lead">The best parts of a destination are often found beyond the guidebook. PTP helps bring local discoveries and the practical details of your trip together.</p><div class="features">
+<article class="feature"><div class="ico">⌖</div><h3>Discover local favourites</h3><p>Find neighbourhood spots and experiences beyond the standard tourist trail.</p></article>
+<article class="feature"><div class="ico">♨</div><h3>Eat like a local</h3><p>Explore street food, local restaurants and the flavours people love in each destination.</p></article>
+<article class="feature"><div class="ico">✧</div><h3>Find hidden gems</h3><p>Uncover interesting places and memorable stops you might otherwise pass by.</p></article>
+<article class="feature"><div class="ico">⌂</div><h3>Stay in the right place</h3><p>Explore accommodation options and choose a base that suits the way you want to travel.</p></article>
+<article class="feature"><div class="ico">◎</div><h3>Build your own adventure</h3><p>Shape your days around your interests instead of following a group timetable.</p></article>
+<article class="feature"><div class="ico">↗</div><h3>Keep the details together</h3><p>Bring your plans and important trip information together in one handy place.</p></article>
 </div></div></section>
-<section class="section split" id="experience"><div class="wrap split-grid"><div class="photo" role="img" aria-label="Beautiful mountain lake travel destination"></div><div><div class="kicker">From inspiration to take-off</div><h2>From “what if?” to “wish you were here.”</h2><p>Planning should be part of the adventure, not the hard part. PTP helps connect the inspiration, research and practical details of travelling in one thoughtfully designed experience.</p><p>Explore possibilities, shape your itinerary and bring the important parts of your trip together — all with more room for the moments that matter.</p><a class="btn" href="#app">Start exploring PTP →</a></div></div></section>
-<section class="section"><div class="wrap center"><div class="kicker">A clearer way to get there</div><h2>Your next great trip starts here.</h2><p class="lead">A simple flow that takes you from the first idea to the open road.</p><div class="steps">
-<div class="step"><div class="step-num">01</div><h3>Discover</h3><p>Find inspiration and destinations that spark your curiosity.</p></div>
-<div class="step"><div class="step-num">02</div><h3>Plan</h3><p>Shape an itinerary around the way you want to travel.</p></div>
-<div class="step"><div class="step-num">03</div><h3>Organise</h3><p>Bring your travel details together in one place.</p></div>
-<div class="step"><div class="step-num">04</div><h3>Go</h3><p>Spend less time juggling tabs and more time out there.</p></div>
+
+<section class="section local-life" id="local-life"><div class="wrap"><div class="local-intro center"><div class="kicker">The secret is going local</div><h2>Eat local. Wander further.<br>Make your own discoveries.</h2><p class="lead">A destination is more than its famous landmarks. Find the food stalls, family-run cafés, lively markets and everyday places that make somewhere special.</p></div><div class="local-grid">
+<article class="local-card local-food"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1100&q=85" alt="A table of freshly prepared local food" loading="lazy"><div class="local-caption"><span>01 / TASTE</span><h3>Follow the flavour</h3><p>Discover local dishes, street food and places worth coming back for.</p></div></article>
+<article class="local-card"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Food being prepared at a lively local food spot" loading="lazy"><div class="local-caption"><span>02 / EXPLORE</span><h3>Find the neighbourhood gems</h3><p>Go beyond the obvious and see what makes each area unique.</p></div></article>
+<article class="local-card"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Welcoming independent restaurant interior" loading="lazy"><div class="local-caption"><span>03 / CONNECT</span><h3>Experience everyday life</h3><p>Make room for the cafés, markets and local places that give a city its character.</p></div></article>
+</div><p class="local-note">No tour group. No rigid schedule. Just more freedom to explore — with PTP helping you find your way.</p></div></section>
+
+<section class="section split" id="experience"><div class="wrap split-grid"><div class="photo" role="img" aria-label="Beautiful mountain lake travel destination"></div><div><div class="kicker">Confidence without a tour group</div><h2>Explore on your terms. Feel more at home wherever you go.</h2><p>You choose the pace, the places and the experiences. PTP is designed to help you discover what is around you and organise the details, without having to depend on a paid tour guide to show you every step.</p><p>Spend less time figuring everything out and more time enjoying the local side of every destination.</p><a class="btn" href="#app">Start exploring PTP →</a></div></div></section>
+<section class="section"><div class="wrap center"><div class="kicker">Your trip. Your pace.</div><h2>Three steps to a more local adventure.</h2><p class="lead">Use PTP to get inspired, find local experiences and bring your plans together — then head out and explore.</p><div class="steps">
+<div class="step"><div class="step-num">01</div><h3>Choose your destination</h3><p>Start with a place you are excited to explore.</p></div>
+<div class="step"><div class="step-num">02</div><h3>Find local favourites</h3><p>Look for local food, hidden gems and experiences.</p></div>
+<div class="step"><div class="step-num">03</div><h3>Make it your own</h3><p>Build a flexible plan around your interests.</p></div>
+<div class="step"><div class="step-num">04</div><h3>Explore freely</h3><p>Go at your own pace and enjoy the place like a local.</p></div>
 </div></div></section>
-<section class="section" id="explore"><div class="wrap center"><div class="kicker">The world is waiting</div><h2>However you love to travel.</h2><p class="lead">Big city energy, quiet coastlines, wild landscapes or a little bit of everything. Make the journey yours.</p><div class="destinations">
-<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=85')"><strong>Island escapes</strong></div>
-<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85')"><strong>City discoveries</strong></div>
-<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85')"><strong>Outdoor adventures</strong></div>
-<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85')"><strong>Slow travel moments</strong></div>
+<section class="section" id="explore"><div class="wrap center"><div class="kicker">Not just the postcard places</div><h2>Discover the everyday magic of somewhere new.</h2><p class="lead">From busy food streets to quiet neighbourhood cafés, the local side of a destination is waiting to be found.</p><div class="destinations">
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=85')"><strong>Local food discoveries</strong></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85')"><strong>Neighbourhood life</strong></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85')"><strong>Local markets</strong></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85')"><strong>Places beyond the guidebook</strong></div>
 </div></div></section>
-<section class="section about center" id="about"><div class="wrap"><div class="kicker">Meet PTP</div><h2>Travel should feel exciting<br>from the very beginning.</h2><p>Perfect Trip Planning is built around a simple idea: your travel experience should feel connected. We’re bringing planning, discovery and the details of your journey closer together — so it’s easier to turn places you dream about into places you go.</p></div></section>
-<section class="cta" id="app"><div class="wrap"><div class="kicker">Your next chapter is out there</div><h2>Make room for more moments.</h2><p>Ready to plan your next adventure? Discover the Perfect Trip Planning app and bring your journey together.</p><a class="btn" href="https://www.perfecttripplanning.com/app">Explore the PTP app →</a></div></section>
+<section class="section about center" id="about"><div class="wrap"><div class="kicker">The PTP idea</div><h2>You don’t need a tour guide<br>to discover the real place.</h2><p>The best travel memories can come from a bowl of noodles at a tiny local shop, a market you stumbled upon or a street you decided to wander down. Perfect Trip Planning aims to put more of those discoveries within reach — helping you explore independently, with useful local inspiration and your trip details in one place.</p></div></section>
+<section class="cta" id="app"><div class="wrap"><div class="kicker">Travel independently with PTP</div><h2>Go beyond the tourist trail.</h2><p>Discover local food, find places with character and explore at your own pace. Let PTP help you bring your next adventure together.</p><a class="btn" href="https://www.perfecttripplanning.com/app">Explore the PTP app →</a></div></section>
 </main>
 <footer class="footer"><div class="wrap footrow"><a class="brand" href="#"><span class="mark">✦</span><span style="color:white">PERFECT TRIP PLANNING</span></a><small>© 2026 Perfect Trip Planning. All rights reserved.</small><a href="#app">Explore the app ↑</a></div></footer>
 <script>
