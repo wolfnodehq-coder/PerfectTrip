@@ -95,7 +95,13 @@
 /* Local food and independent-travel story */
 .hero{background-image:linear-gradient(90deg,rgba(4,29,42,.9),rgba(4,29,42,.58) 58%,rgba(4,29,42,.2)),url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=2200&q=85')}
 .local-life{background:#f7fbfa}
-.local-intro{max-width:800px;margin:0 auto 44px}
+.local-intro{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,8vw,112px);align-items:end;margin:0 auto 58px;max-width:1080px}
+.local-heading .kicker{margin-bottom:22px}
+.local-heading h2{font-size:clamp(46px,6.3vw,76px);line-height:.99;letter-spacing:-.065em;margin:0;font-weight:800;color:#102b3a}
+.local-period{color:#12b8a6}
+.local-copy{max-width:440px;padding-bottom:5px}
+.local-copy p{font-size:17px;line-height:1.75;letter-spacing:-.01em;color:#536a75;margin:0 0 13px}
+.local-copy p+p{font-size:14px;line-height:1.8;color:#71848d;margin-bottom:0}
 .local-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px}
 .local-card{position:relative;min-height:360px;overflow:hidden;border-radius:22px;background:#dcebea;isolation:isolate}
 .local-card:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(0deg,rgba(4,28,39,.88),transparent);z-index:0}
@@ -106,8 +112,8 @@
 .local-caption h3{font:700 22px Manrope,sans-serif;margin:9px 0 6px}
 .local-caption p{font-size:13px;line-height:1.6;color:#e3eff0;margin:0}
 .local-note{text-align:center;color:#39716f;font-weight:600;font-size:14px;margin:28px auto 0;line-height:1.7}
-@media(max-width:800px){.local-grid{grid-template-columns:1fr 1fr}.local-food{grid-column:1/-1;min-height:330px}.local-card{min-height:290px}}
-@media(max-width:520px){.local-intro{margin-bottom:30px}.local-grid{grid-template-columns:1fr;gap:13px}.local-food{grid-column:auto;min-height:300px}.local-card{min-height:270px;border-radius:17px}.local-caption{left:19px;right:19px;bottom:19px}.local-caption h3{font-size:20px}.local-note{font-size:13px}}
+@media(max-width:800px){.local-intro{grid-template-columns:1fr;gap:22px;margin-bottom:38px}.local-heading h2{font-size:clamp(44px,8vw,62px)}.local-copy{max-width:620px}.local-copy p{font-size:16px}.local-grid{grid-template-columns:1fr 1fr}.local-food{grid-column:1/-1;min-height:330px}.local-card{min-height:290px}}
+@media(max-width:520px){.local-intro{margin-bottom:30px;gap:17px}.local-heading .kicker{margin-bottom:16px}.local-heading h2{font-size:clamp(42px,11vw,54px);line-height:1.02}.local-copy p{font-size:15px;line-height:1.7}.local-copy p+p{font-size:13px}.local-grid{grid-template-columns:1fr;gap:13px}.local-food{grid-column:auto;min-height:300px}.local-card{min-height:270px;border-radius:17px}.local-caption{left:19px;right:19px;bottom:19px}.local-caption h3{font-size:20px}.local-note{font-size:13px}}
 
 </style>
 </head>
@@ -128,7 +134,7 @@
 <article class="feature"><div class="ico">↗</div><h3>Keep the details together</h3><p>Bring your plans and important trip information together in one handy place.</p></article>
 </div></div></section>
 
-<section class="section local-life" id="local-life"><div class="wrap"><div class="local-intro center"><div class="kicker">The secret is going local</div><h2>Eat local. Wander further.<br>Make your own discoveries.</h2><p class="lead">A destination is more than its famous landmarks. Find the food stalls, family-run cafés, lively markets and everyday places that make somewhere special.</p></div><div class="local-grid">
+<section class="section local-life" id="local-life"><div class="wrap"><div class="local-intro"><div class="local-heading"><div class="kicker">A different way to travel</div><h2>The city is yours<br>to discover<span class="local-period">.</span></h2></div><div class="local-copy"><p>Skip the packaged itinerary. Find the places locals return to — the food, neighbourhoods and experiences that make a destination worth exploring.</p><p>PTP brings local discovery and trip essentials together, so you can travel independently and on your terms.</p></div></div><div class="local-grid">
 <article class="local-card local-food"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1100&q=85" alt="A table of freshly prepared local food" loading="lazy"><div class="local-caption"><span>01 / TASTE</span><h3>Follow the flavour</h3><p>Discover local dishes, street food and places worth coming back for.</p></div></article>
 <article class="local-card"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Food being prepared at a lively local food spot" loading="lazy"><div class="local-caption"><span>02 / EXPLORE</span><h3>Find the neighbourhood gems</h3><p>Go beyond the obvious and see what makes each area unique.</p></div></article>
 <article class="local-card"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Welcoming independent restaurant interior" loading="lazy"><div class="local-caption"><span>03 / CONNECT</span><h3>Experience everyday life</h3><p>Make room for the cafés, markets and local places that give a city its character.</p></div></article>
